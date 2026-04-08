@@ -1,0 +1,1103 @@
+@media (max-width: 1399.98px) {}
+
+@media (max-width: 1199.98px) {
+  .header .main-navigation>.primary-menu>li a {
+    font-size: 15px;
+  }
+
+  .webinar .card .image img {
+    object-fit: contain;
+  }
+}
+
+@media (max-width: 991.98px) {
+  .horizontal_tab .accordion {
+    max-width: 720px;
+    margin: 0 auto;
+    width: 100%;
+  }
+
+  .billion-reverse-mortgages .lists>div {
+    width: 100%;
+    max-width: none;
+  }
+
+  .header-left {
+    gap: 0;
+  }
+
+  .hero-banner .banner-image {
+    padding-left: 40px
+  }
+
+  .header-mob-responsive .container {
+    padding-left: 0;
+    padding-right: 0;
+    margin: 0;
+  }
+
+  .header-mob-responsive .menu-toggle {
+    border: none;
+    width: 60px;
+    background-color: var(--dark-green);
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    justify-content: center;
+    padding: 15px;
+    flex: 0 0 auto;
+    opacity: 1;
+  }
+
+  .header-mob-responsive .menu-toggle span {
+    display: block;
+    background: var(--white);
+    height: 3px;
+    width: 100%;
+  }
+
+  header.header-mob-responsive .menu-toggle.active:after {
+    background: url(../images/close.svg);
+    content: "";
+    position: absolute;
+    width: 60px;
+    height: 60px;
+    background-repeat: no-repeat;
+    background-size: 25px;
+    left: 0;
+    top: 0;
+    background-position: center;
+  }
+
+
+  header.header-mob-responsive .active span {
+    display: none;
+  }
+
+  .header-left .logo {
+    padding-left: 20px;
+    padding-right: 20px;
+    flex: 1;
+    text-align: center;
+    max-width: 265px;
+  }
+
+  .header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .mobile-sub-menu {
+    position: absolute;
+    top: 100%;
+    width: 85%;
+    background-color: var(--white);
+    box-shadow: 0 2px 2px rgba(0, 0, 0, 0.3);
+    transition: .4s;
+    transform: translateX(-650px);
+  }
+
+  .mobile-sub-menu nav#site-navigation {
+    display: block !important;
+  }
+
+  .mobile-sub-menu.active {
+    transform: translateX(-0px);
+  }
+
+  .main-navigation .primary-menu {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    padding: 15px 0;
+  }
+
+  .main-navigation .primary-menu>li {
+    width: 100%;
+  }
+
+  .header .main-navigation>.primary-menu>li a {
+    padding: 12px 15px;
+  }
+
+  .header .main-navigation li a:hover {
+    color: var(--dark-green);
+  }
+
+  .mobile-sub-menu .header-right ul {
+    flex-direction: column-reverse;
+    align-items: flex-start;
+    padding: 0 15px 20px;
+  }
+
+  .mobile-sub-menu .header-right ul li,
+  .mobile-sub-menu .header-right ul li.menu-btm-btn button {
+    width: 100%;
+  }
+
+  .main-navigation>.primary-menu>li .sub-menu {
+    position: static;
+    flex-direction: column;
+    display: none;
+    margin: 0;
+    box-shadow: none;
+  }
+
+  .main-navigation>.primary-menu>li.menu-item-has-children>a:before {
+    content: "";
+    position: absolute;
+    width: 16px;
+    height: 12px;
+    background: url(../images/Vector.svg) no-repeat center/16px auto;
+    right: 15px;
+    transition: .3s;
+  }
+
+  .main-navigation>.primary-menu>li.active>a:before {
+    transform: rotate(180deg);
+  }
+
+  .main-navigation>.primary-menu>li.active>a {
+    font-weight: 600;
+    color: var(--dark-green);
+    position: relative;
+  }
+
+  .main-navigation>.primary-menu>li.active .sub-menu {
+    display: flex;
+    transform: scale(1, 1);
+    gap: 0;
+    /* padding: 0 15px; */
+    padding: 15px;
+    opacity: 1;
+  }
+
+  .header .main-navigation>.primary-menu .first-menu>li .description {
+    display: none;
+  }
+
+  .header .main-navigation>.primary-menu .first-menu>li {
+    border: none;
+    padding: 0;
+  }
+
+  .header .main-navigation>.primary-menu .first-menu>li a {
+    margin: 0;
+    font-weight: 400;
+  }
+
+  .chip-product-title {
+    display: block;
+    flex-direction: column;
+    width: unset;
+    height: unset;
+    padding: unset;
+    background: none;
+    margin: 0;
+  }
+
+  .chip-products {
+    padding-bottom: 0;
+  }
+
+  .our-solution {
+    background: none;
+    padding: 30px 0 0;
+  }
+
+  .our-solution>h3 {
+    font-size: 20px;
+    font-weight: 600;
+    text-align: center;
+    padding: 0 15px;
+    width: 80%;
+    margin: 0 auto 15px;
+    color: var(--dark-green) !important;
+  }
+
+  .horizontal_tab .accordion {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .our-solution .accordion-item {
+    border-radius: 0 !important;
+    background: #002E36;
+    border: none;
+  }
+
+  .our-solution .accordion-item.accordion-open {
+    background: #fff;
+  }
+
+  .horizontal_tab .accordion-item:first-child {
+    /* padding-top: 20px; */
+    /* margin-top: -30px; */
+    /* border: none; */
+    /* border-radius: 0; */
+  }
+
+  .horizontal_tab .accordion-item:last-child {
+    padding-bottom: 20px;
+  }
+
+  .horizontal_tab .accordion-body {
+    padding: 0;
+  }
+
+  .horizontal_tab .offering-content {
+    padding: 15px 15px 40px 15px;
+  }
+
+  .horizontal_tab .offering-content h4 {
+    font-size: 20px;
+  }
+
+  .horizontal_tab .offering-content h6 {
+    font-size: 14px;
+  }
+
+  .accordion-item.accordion-open button {
+    font-weight: 600 !important;
+  }
+
+  .horizontal_tab .accordion-header button {
+    background-color: #FFFBE6;
+    color: #000;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 150%;
+    padding: 20px 16px;
+    border-radius: 0 !important;
+    box-shadow: none;
+  }
+
+  .horizontal_tab .accordion-header .accordion-button:after {
+    background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M5.115 6L12 12.885L18.885 6L21 8.13L12 17.13L3 8.13L5.115 6Z" fill="black"/></svg>');
+  }
+
+
+
+  .outer-support-section .container {
+    flex-direction: column;
+  }
+
+  .outer-support-section .contact-form {
+    width: -webkit-fill-available;
+    margin-left: 0;
+  }
+
+  .contact-form .container .container {
+    padding: 0;
+  }
+
+  .chip-sales .chip-sales-inner {
+    width: -webkit-fill-available !important;
+  }
+
+  .billion-reverse-mortgages {
+    padding: 60px 0;
+  }
+
+  .billion-reverse-mortgages .lists {
+    top: 0;
+  }
+
+  .outer-support-section {
+    margin-top: 40px;
+  }
+
+  .footer-top {
+    padding: 40px 0;
+  }
+
+  .products-lists-item li {
+    flex-basis: 100%;
+  }
+
+  .products-lists-item li:last-child {
+    margin: 0;
+  }
+
+
+  .our-solutions .chip-product-content .chip-product-content {
+    padding: 0;
+  }
+
+  .our-solutions .chip-products {
+    padding-bottom: 20px;
+  }
+
+  section.rates {
+    padding: 40px 0;
+    background-color: var(--blue-gray);
+  }
+
+  section.rates .container {
+    margin: auto;
+  }
+
+  section.rates .container>h3 {
+    color: var(--dark-green);
+    font-weight: 600;
+    font-size: 20px;
+    text-align: center;
+    margin-bottom: 20px;
+    padding-right: calc(var(--bs-gutter-x)* .5);
+    padding-left: calc(var(--bs-gutter-x)* .5);
+  }
+
+  .our-solutions .accordion-item {
+    background-color: transparent;
+    border: none;
+    border-radius: 0;
+  }
+
+  .our-solutions .rates .accordion-item.accordion-open {
+    background-color: #fff;
+    margin-top: 40px;
+  }
+
+  .our-solutions .rates .accordion-item.accordion-open .accordion-header {
+    margin-top: -40px;
+  }
+
+  .our-solutions .rates.horizontal_tab .accordion-collapse {
+    padding-right: calc(var(--bs-gutter-x)* .5);
+    padding-left: calc(var(--bs-gutter-x)* .5);
+    padding-top: 30px;
+    padding-bottom: 20px;
+  }
+
+  .rates-download {
+    flex-wrap: wrap;
+  }
+
+  .rates-download * {
+    flex-basis: 100%;
+  }
+
+  .rates-download a {
+    display: block;
+  }
+
+  .our-solutions .get-started-rates.container {
+    padding-right: calc(var(--bs-gutter-x)* .5);
+    padding-left: calc(var(--bs-gutter-x)* .5);
+    margin-top: 30px;
+  }
+
+  .our-solutions .get-started-rates h3 {
+    font-size: 20px;
+  }
+
+  .get-start-section>* {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 0 20px;
+  }
+
+  .get-start-section>* p {
+    margin: 0;
+    font-weight: 600;
+    color: var(--dark-green);
+  }
+
+
+  .get-started-rates .insights-col {
+    padding-left: calc(var(--bs-gutter-x)* .5);
+  }
+
+  .get-started-rates .insights-col .row {
+    /* flex-direction: column; */
+    /* gap: 20px; */
+  }
+
+  .get-started-rates .insights-col .col-4 {
+    /* width: 100%; */
+  }
+
+  .our-solutions .outer-support-section {
+    padding-bottom: 50px;
+  }
+
+  .hero-banner .banner-content {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero-banner .banner-content:before {
+    content: "";
+    width: 100%;
+    height: 160px;
+    position: absolute;
+    top: -160px;
+    left: 0;
+    background: rgb(0, 65, 76);
+    background: linear-gradient(0deg, rgba(0, 65, 76, 1) 0%, rgba(0, 65, 76, 0) 100%);
+  }
+
+  .our-solutions .chip-product-title>h3 {
+    background-color: var(--dark-green);
+  }
+
+  section.case-study {
+    padding: 40px 0 60px;
+  }
+
+  section.case-study .inner {
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    gap: 40px;
+  }
+
+  section.case-study .case-study-image,
+  section.case-study .content-section {
+    flex-basis: 100%;
+  }
+
+  table.table-rates {
+    width: auto;
+  }
+
+  .hero-banner .carousel-item {
+    align-items: stretch;
+  }
+
+  .solution-section {}
+
+  .solution-section h3 {
+    background-color: var(--dark-green);
+    color: #fff;
+    padding: 15px 15px 60px;
+    font-size: 20px;
+    text-align: center;
+    font-weight: 600;
+    margin: 0;
+  }
+
+  .solution-section .accordion-item {
+    border: none;
+    border-radius: 0;
+    background: none;
+  }
+
+  .solution-section .accordion-item .container {
+    max-width: none;
+  }
+
+  .solution-section .accordion-item:first-child {
+    margin-top: -40px;
+    background: none;
+  }
+
+  .solution-section .accordion-header {
+    position: relative;
+    z-index: 1;
+  }
+
+  .solution-section .accordion {
+    /* margin-top: -30px; */
+    background-color: var(--blue-gray);
+    max-width: none;
+  }
+
+  .solution-section .left-side-section {
+    background-color: #F2F9F4;
+    padding: 60px 15px 30px;
+    margin-top: -44px;
+  }
+
+  .solution-section .right-side-section {
+    padding: 30px 15px;
+    background: #fff;
+  }
+
+  .solution-section .accordion-body h4 {
+    font-size: 20px;
+    color: var(--dark-green);
+    margin-bottom: 20px;
+  }
+
+  .solution-section .accordion-body ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .solution-section .accordion-body li {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+    gap: 15px;
+  }
+
+  .solution-section .accordion-body li:last-child {
+    margin-bottom: 0;
+  }
+
+  .solution-section .accordion-body li p {
+    margin: 0;
+    font-weight: 600;
+    color: var(--dark-green);
+  }
+
+  .solution-section .accordion-body li a {
+    min-width: 14px;
+    /* width: 14px; */
+  }
+
+  .webinar-straight {
+    margin-top: 0;
+  }
+
+  .webinar-straight.building-webinar .wp-block-columns.container .wp-block-column h3,
+  .building-webinar .wp-block-columns.container .wp-block-column h3 {
+    font-size: 20px;
+  }
+
+  .media-straight .press-release-lists>.wp-block-columns .wp-block-column:last-child {
+    text-align: left;
+  }
+
+  .media-straight .press-release-lists>.wp-block-columns {
+    gap: 15px;
+  }
+
+  .insides-straight.building-webinar,
+  .media-straight {
+    padding-top: 40px;
+    padding-bottom: 40px;
+  }
+
+  .insides-straight .key-insides-main .row {
+    gap: 20px
+  }
+
+  .insides-straight .key-insides-main .row .col {
+    flex-basis: 100%;
+  }
+
+  .media-straight h3.wp-block-heading {
+    font-size: 20px;
+    margin-bottom: 20px;
+  }
+
+  .contact-straight .container {
+    padding: 0;
+  }
+
+  .contact-straight .chip-sales {
+    padding: 40px 15px;
+  }
+
+  .contact-straight .chip-sales .banner-image {
+    left: 0;
+    width: 100%;
+  }
+
+  .contact-straight .chip-sales.rm-plans {
+    position: relative;
+  }
+
+  .rm-calculator .chip-sales .support-team {
+    transform: scale(.5);
+    height: 85px;
+  }
+
+  .rm-calculator .col-md-8 {
+    width: 100%;
+  }
+
+  .rm-calculator .col-md-4 {
+    width: 100%;
+    margin-top: 30px;
+  }
+
+  .contact-us-section h2 {
+    font-size: 24px;
+  }
+
+  .case-study-section {
+    width: 100%;
+  }
+
+  .resource-building-main {
+    flex-direction: column;
+  }
+
+  .subscribe-form .row>div {
+    padding: 30px;
+  }
+
+  .card .read-more-action a.btn {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .get-started-section .get-started-rates>.row {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .get-started-section .get-started-rates>.row>* {
+    width: 100%;
+    max-width: none;
+  }
+
+  .quick-calculator-main {
+    margin: 50px 0;
+    background: #002E36;
+    padding: 30px 0;
+  }
+
+  .quick-calculator .frm-section>.row {
+    flex-direction: column;
+  }
+
+  .quick-calculator .top-header h2 {
+    font-size: 32px;
+  }
+
+
+  #pre-fill-quick-calculator span {
+    width: auto;
+    text-align: center;
+    font-size: 18px;
+    padding: 20px;
+  }
+
+  #pre-fill-quick-calculator span:after {
+    bottom: 100%;
+    left: 50%;
+    top: auto;
+
+    border-color: rgba(0, 65, 76, 0);
+    border-bottom-color: #00414C;
+
+    margin-left: -15px;
+  }
+
+
+  .fifty-five-banner-top-section .wp-block-columns {
+    flex-direction: column;
+    gap: 0;
+    padding-top: 40px;
+    padding-bottom: 40px;
+  }
+
+  .fifty-five-banner-top-section .wp-block-columns .wp-block-column {
+    max-width: none;
+  }
+
+  .fifty-five-banner-top-section .popup_block {
+    justify-content: center;
+  }
+
+  .featured-blog-arrow-slider.blog-banner ul.slick-dots {
+    margin-left: -200px;
+  }
+
+
+
+}
+
+@media (max-width: 767.98px) {
+
+
+  .resource-building-main,
+  .webinar .row {
+    display: block !important;
+  }
+
+  .webinar-section-main div#popThank {
+    width: 100%;
+    margin: 0 0px;
+  }
+
+  .webinar-section-main .webinar-inner .closebtn {
+    right: 0px;
+  }
+
+  .chip-sales .container {
+    padding: 0;
+  }
+
+  iframe {
+    width: 100%;
+    padding: 0 4px 0 3px;
+    margin: 0;
+  }
+
+  .ytp-cued-thumbnail-overlay-image {
+    background-size: contain !important;
+  }
+
+  .chip-sales button,
+  .chip-sales a {
+    display: block;
+    text-align: center;
+    width: 100%;
+    margin: 20px 0;
+  }
+
+  .contact-form form div div {
+    margin: 5px 0;
+  }
+
+  .accordion-item.accordion-close {
+    font-weight: 400;
+  }
+
+  .footer-links .col {
+    flex-basis: 50%;
+    padding: 15px;
+  }
+
+  .copyright .col {
+    flex-basis: 100%;
+  }
+
+  .foot-social {
+    justify-content: space-between;
+  }
+
+  .hero-banner .container {
+    padding: 0;
+  }
+
+  .hero-banner .carousel-item,
+  .hero-banner.tiny-banner .carousel-item {
+    flex-direction: column-reverse;
+    height: auto;
+  }
+
+  .hero-banner .banner-content {
+    padding: 30px 15px;
+  }
+
+  .hero-banner .banner-image {
+    position: static;
+    width: 100%;
+    padding-left: 0;
+  }
+
+  .hero-banner h1 {
+    font-size: 2em;
+  }
+
+  .billion-reverse-mortgages {
+    padding: 50px 0;
+    background-position: 0 0;
+  }
+
+  .billion-reverse-mortgages .lists {
+    font-size: 10px;
+    top: 0;
+  }
+
+  .billion-reverse-mortgages .lists>div {
+    padding: 40px;
+  }
+
+  .billion-reverse-mortgages .lists .item-1 {
+    padding-top: 50px;
+    padding-bottom: 50px;
+  }
+
+  .outer-support-section {
+    margin-top: 0;
+  }
+
+  .chip-sales {
+    box-shadow: none;
+    padding: 60px 0 0;
+  }
+
+  .outer-support-section>.container {
+    flex-direction: column;
+    background-color: #00242A;
+    align-items: stretch;
+    justify-content: flex-start;
+    padding-bottom: 40px;
+  }
+
+  .chip-sales .chip-sales-inner {
+    width: 100%;
+  }
+
+  .chip-sales .support-team {}
+
+  .chip-sales h3 {
+    font-size: 20px;
+    line-height: normal;
+  }
+
+  .chip-sales p {
+    font-size: 14px;
+    margin: 0 0 15px;
+    line-height: normal;
+  }
+
+  .chip-sales button {
+    width: 100%;
+  }
+
+  .contact-form {
+    margin: 0;
+  }
+
+  .success-stories {
+    padding: 40px 0;
+  }
+
+  .heading-section h2 {
+    font-size: 32px;
+    letter-spacing: -2px;
+  }
+
+  .heading-section p {
+    font-size: .875em;
+  }
+
+  .heading-section p br {
+    display: none;
+  }
+
+  .success-stories .slick-slider {
+    margin: 20px 0;
+  }
+
+
+
+  button.primary,
+  a.primary,
+  .menu-btm-btn button,
+  button.secondary,
+  a.secondary {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+
+  .cta {
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+
+  .get-start-section .learn {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .get-start-section .learn a.primary {
+    width: 100%;
+  }
+
+  .all-documents .accordion-item {
+    margin-bottom: 40px;
+  }
+
+  .all-documents .document-download-btn {}
+
+  .all-documents .document-download-btn a {
+    width: 100%;
+  }
+
+  .all-documents .accordion-button::after {
+    visibility: visible;
+  }
+
+  .all-documents .document-main .item-section {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .media-straight .press-release-lists>.wp-block-columns {
+    margin-bottom: 35px;
+  }
+
+  .media-straight .press-release-lists .wp-block-buttons>.wp-block-button {
+    display: block;
+  }
+
+  .media-straight .press-release-lists .wp-block-button__link {
+    width: 100%;
+  }
+
+  .rm-calculator .accordion-button .title,
+  .rm-calculator .sub_head label {
+    font-size: 16px;
+  }
+
+  .rm-calculator .chip-sales {
+    margin-top: 20px;
+    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+  }
+
+  .rm-calculator .chip-sales .support-team {
+    transform: scale(.8);
+    height: 125px;
+  }
+
+  .success-stories .slick-slide,
+  .success-stories .slick-initialized .slick-slide.slick-current.slick-active {
+    transform: scale(1);
+  }
+
+  .success-stories .slick-slide {
+    opacity: 0;
+  }
+
+  .success-stories .slick-slide.slick-current.slick-active,
+  .success-stories .slick-slide.slick-current.slick-active+.slick-slide {
+    opacity: 1;
+  }
+
+  .success-stories .slick-track {
+    gap: 15px;
+  }
+
+  .success-stories .slick-slide {
+    align-items: stretch;
+    max-width: 300px;
+  }
+
+  .success-stories .slide {
+    padding: 20px;
+  }
+
+  .success-stories .slick-list.draggable {
+    padding-right: 50px !important;
+  }
+
+  section .slick-dots li button:before {
+    width: 10px;
+    height: 10px;
+  }
+
+  .all-documents {
+    margin-top: 40px;
+    margin-bottom: 40px;
+  }
+
+  .building-webinar .wp-block-columns.container {
+    gap: 15px;
+  }
+
+  .building-webinar .wp-block-columns.container .wp-block-column.building-webinar-text,
+  .building-webinar .wp-block-columns.container .wp-block-column {
+    width: 100%;
+    flex: 0 0 100% !important;
+  }
+
+  .webinar .card .image img,
+  .get-started-rates .card .image img {
+    object-fit: cover;
+    height: auto;
+  }
+
+  .get-started-rates .insights-col .row {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .get-started-rates .insights-col .col-4 {
+    width: 100%;
+  }
+
+  .quick-calculator .frm-section form {
+    flex-direction: column;
+  }
+
+  .quick-calculator .frm-section>.row>.col-md-6 {
+    padding: 20px;
+  }
+
+  .quick-calculator .inner {
+    width: 100%;
+  }
+
+  .quick-calculator .right-section .move-to-rm-page {
+    text-align: center;
+    flex-direction: column-reverse;
+    gap: 20px;
+  }
+
+  .quick-calculator .frm-section .right-section .update-quote {
+    width: 100%;
+  }
+
+  .quick-calculator .valid-result {
+    font-size: 24px;
+  }
+
+  .quick-calculator .frm-section>.row>.col-md-6.mobile-right-section {
+    display: none;
+  }
+
+  .fifty-five-banner-top-section .wp-block-columns {
+    padding: 25px 15px;
+  }
+
+  .fifty-five-banner-top-section .wp-block-image img {
+    width: 260px;
+  }
+
+  .fifty-five-banner-top-section .popup_block img {
+    width: 100%;
+  }
+
+  .featured-blog-arrow-slider {
+    padding-top: 30px;
+  }
+
+  .featured-blog-arrow-slider.hero-banner.white-bg-content .carousel-item {
+    flex-direction: column-reverse;
+  }
+
+  .featured-blog-arrow-slider.hero-banner .banner-image {
+    position: static;
+    height: 200px;
+    width: 100%;
+  }
+
+  .featured-blog-arrow-slider .banner-image img {
+    border-radius: 15px 15px 0 0;
+  }
+
+  .featured-blog-arrow-slider.hero-banner.white-bg-content .banner-content {
+    width: 100%;
+    border-radius: 0 0 15px 15px;
+    padding: 20px;
+  }
+
+  .featured-blog-arrow-slider.blog-banner ul.slick-dots {
+    bottom: -30px;
+    margin: 15px auto 0;
+  }
+
+  .fifty-five-banner-top-section .popup_block * {
+    height: auto;
+  }
+}
+
+
+
+
+@media (max-width: 359.98px) {
+  .chip-sales .support-team {
+    transform: scale(.75);
+  }
+
+  .success-stories .slick-list.draggable {
+    padding-right: 0 !important;
+  }
+
+  .success-stories .slide {
+    max-width: 290px;
+  }
+}

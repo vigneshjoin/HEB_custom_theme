@@ -1,0 +1,72 @@
+.hero-banner .carousel-item {
+    min-height: 480px;
+}
+.hero-banner h1{
+	    letter-spacing: -1.02px;
+}
+.our-solutions .horizontal_tab .inner {
+    margin-top: -58px;
+}
+.horizontal_tab .inner>h3{
+	letter-spacing: -0.64px;
+}
+.horizontal_tab .nav-tabs li.active button {
+    font-weight: 600;
+}
+.rate-head p, .rate-head h3{
+    color: #000;
+}
+.success-stories {
+    background-color: var(--blue-gray);
+}
+.success-stories p {
+	color: var(--dark-grey);
+}
+/* .success-stories .center-slider .slick-current.slick-active h6 {
+    font-size: 25px;
+    font-weight: 400;
+}
+.success-stories .slide h6{
+    font-size: 16px;
+    font-weight: 400;
+} 
+.success-stories .slide small{
+    font-size: 16px;
+}
+*/
+.building-webinar:before {
+	display: none;
+}
+
+.success-stories .slick-dots li button:before {
+    color: var(--hover-green);
+}
+.building-webinar .cta .wp-block-button__link {
+    padding: 9px 16px;
+}
+body .building-webinar .wp-block-columns.container .building-webinar-text {
+    flex: unset !important;
+    display: block !important;
+}
+.building-webinar .wp-block-columns.container .building-webinar-text h3 {
+    width: 100%;
+}
+.building-webinar-text p:empty {
+    display: none;
+}
+.building-webinar-text  p {
+    clear: both;
+}
+/* Media query starts */
+@media (min-width: 1140px) {
+	.banner-content p.find-text {
+	    width: 502px;
+	}
+	.success-stories p {
+	    width: 728px;
+	    margin: 0 auto;
+	}
+	body .building-webinar .wp-block-columns.container .building-webinar-text {
+		width: 70%;
+	}
+}

@@ -1,0 +1,6 @@
+.better55-page .slick-next::before{
+  content: '';
+}
+.better55-page .slick-prev::before {
+  content: '';
+}

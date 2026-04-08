@@ -1,0 +1,526 @@
+section.refer-client {
+   padding-bottom: 60px;
+}
+
+.grey-sec {
+   background-color: var(--blue-gray);
+}
+
+.grey-sec .container .wp-block-group.container {
+   padding: 0;
+}
+
+.hero-banner .carousel-item {
+   min-height: 483px;
+}
+
+.refer-client-inner .inner-steps {
+   background: #FFF;
+   box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+   padding: 20px 15px;
+}
+
+.refer-client-inner {
+   display: grid;
+   grid-template-columns: 1fr 1fr 1fr 1fr;
+   gap: 24px;
+   margin-top: -60px;
+}
+
+.refer-client-inner h6 {
+   color: var(--dark-green);
+   line-height: 24px;
+   font-weight: 600;
+   margin-bottom: 15px;
+}
+
+.refer-client-inner p {
+   font-size: 20px;
+   line-height: 24px;
+   color: var(--text-light-color);
+   margin-bottom: 0;
+}
+
+
+
+.refer-form-sidebar-sec .wp-block-columns.container.is-layout-flex.wp-block-columns-is-layout-flex {
+   gap: 25px;
+   padding-bottom: 60px;
+}
+
+.refer-form-sidebar-sec .signup-updates {
+   margin-top: 10px;
+   background: #FFF;
+   box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   padding: 20px 0px;
+   gap: 10px;
+}
+
+.signup-updates .wp-block-media-text__content {
+   padding: 0;
+}
+
+.refer-form-sidebar-sec .signup-updates figure {
+   height: 24px;
+   width: 24px;
+}
+
+.refer-form-sidebar-sec .signup-updates p {
+   margin-bottom: 0;
+   font-size: 16px;
+   line-height: 24px;
+   font-weight: 600;
+   color: var(--dark-grey);
+}
+
+.refer-form-sidebar-sec .description{
+   display: none;
+}
+
+.contact-straight .chip-sales .banner-image {
+   background-position: center;
+}
+
+/*********************** Form ***************/
+.form-card-box {
+   background: #FFF;
+   box-shadow: 2px 4px 14px 0px rgba(0, 0, 0, 0.25);
+   padding: 30px;
+}
+
+.form-card-box h4.card-heading {
+   color: var(--dark-green);
+   font-weight: 600;
+   line-height: 37.5px;
+   display: flex;
+   align-items: center;
+   gap: 10px;
+   padding-bottom: 12px;
+   border-bottom: 1px solid #E6ECED;
+   margin-bottom: 0;
+}
+
+.form-card-box h4.card-heading span {
+   background: var(--dark-green);
+   color: #fff;
+   border-radius: 100px;
+   display: flex;
+   min-width: 30px;
+   min-height: 30px;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+   gap: 10px;
+   font-size: 16px;
+   line-height: 24px;
+}
+
+.refer-form-sec .lblblk {
+   font-size: 16px;
+   font-style: normal;
+   font-weight: 600;
+   line-height: 24px;
+   color: var(--dark-green);
+   padding: 0;
+}
+
+.refer-form-sec #testingpbtn {
+   display: none;
+}
+
+
+
+.refer-form-sec .form-title-2 {
+   font-size: 30px;
+   font-weight: bold;
+   color: #00414c;
+   margin-top: 5px;
+   margin-bottom: 30px;
+}
+
+.refer-form-sec label {
+   font-weight: 600;
+}
+
+.refer-form-sec .uneditable-input,
+.refer-form-sec input[type=datetime-local],
+.refer-form-sec input[type=date],
+.refer-form-sec input[type=month],
+.refer-form-sec input[type=time],
+.refer-form-sec input[type=week],
+.refer-form-sec input[type=number],
+.refer-form-sec input[type=email],
+.refer-form-sec input[type=url],
+.refer-form-sec input[type=tel],
+.refer-form-sec input[type=color],
+.refer-form-sec input[type=search],
+.refer-form-sec input[type=text],
+.refer-form-sec input[type=password],
+.refer-form-sec input[type=datetime],
+.refer-form-sec textarea,
+.refer-form-sec select {
+   border: 1px solid var(--border-color-grey);
+   border-radius: 0px;
+   padding: 11px 30px 11px 15px;
+}
+
+.refer-form-sec .currency-input:before {
+   content: "$";
+   position: absolute;
+   left: 15px;
+   top: 24px;
+   transform: translateY(-50%);
+}
+
+.refer-form-sec .fourth-card {
+   margin-top: 30px;
+   padding-bottom: 0;
+}
+
+.refer-form-sec .currency-input {
+   position: relative;
+}
+
+.refer-form-sec .currency-input input {
+   padding-left: 30px;
+}
+
+.fourth-card .client-box > div:nth-child(4) .new-partner-radio {
+   margin: 0 !important;
+}
+
+.refer-form-sec form#referform .new-partner-radio input[type="radio"] {
+   margin: 0 5px;
+/*   zoom: 1.6;*/
+/*   accent-color: var(--dark-green);*/
+    width: 24px;
+    height: 24px;
+}
+
+.refer-form-sec input[type=checkbox]:focus {
+   box-shadow: 0 0 0 .25rem rgba(13, 110, 253, .25);
+}
+
+.refer-form-sec form#referform .new-partner-radio input[value="yes"] {
+   margin-left: 0 !important;
+}
+
+.refer-form-sec form#referform .new-partner-radio input[value="no"] {
+   margin-left: 15px;
+}
+
+.refer-form-sec form#referform .new-partner-radio {
+   align-items: start;
+   display: flex;
+   color: var(--dark-green);
+   position: relative;
+   margin-top: 14px;
+}
+
+.refer-form-sec form {
+   margin: 0 0 20px;
+}
+
+.refer-form-sec img.icn-img {
+   width: 54px;
+}
+
+.refer-form-sec .bg-change {
+   background-color: #efefef;
+   padding-top: 50px;
+   padding-bottom: 50px;
+   text-align: center;
+}
+
+.refer-form-sec .icon-para p {
+   color: #000000;
+   font-size: 20px;
+}
+
+.radio-card2 {
+   position: relative;
+   padding-top: 20px;
+/*   padding-bottom: 25px;*/
+}
+
+/*.refer-form-sec .radio-card2 label.error {
+   position: absolute;
+   bottom: -33px;
+   left: 0px;
+}*/
+
+.form-card-box.second-box {
+   margin: 24px 0px;
+}
+
+.refer-form-sec .uneditable-input:focus,
+.refer-form-sec input[type=datetime-local]:focus,
+.refer-form-sec input[type=date]:focus,
+.refer-form-sec input[type=month]:focus,
+.refer-form-sec input[type=time]:focus,
+.refer-form-sec input[type=week]:focus,
+.refer-form-sec input[type=number]:focus,
+.refer-form-sec input[type=email]:focus,
+.refer-form-sec input[type=url]:focus,
+.refer-form-sec input[type=tel]:focus,
+.refer-form-sec input[type=color]:focus,
+.refer-form-sec input[type=search]:focus,
+.refer-form-sec input[type=text]:focus,
+.refer-form-sec input[type=password]:focus,
+.refer-form-sec input[type=datetime]:focus,
+.refer-form-sec textarea:focus {
+   border-color: rgba(82, 168, 236, .8);
+   outline: 0;
+   outline: dotted thin\9;
+}
+
+/*.refer-form-sec input:focus:required:invalid,
+.refer-form-sec select:focus:required:invalid,
+.refer-form-sec textarea:focus:required:invalid {
+   color: black;
+   border-color: #ee5f5b;
+}*/
+
+/*.refer-form-sec select:focus {
+   border-color: #e9322d;
+   -webkit-box-shadow: 0 0 6px #f8b9b7;
+   -moz-box-shadow: 0 0 6px #f8b9b7;
+   box-shadow: 0 0 6px #f8b9b7;
+}*/
+
+/*input:focus:required:invalid:focus,
+select:focus:required:invalid:focus,
+textarea:focus:required:invalid:focus {
+   border-color: #e9322d;
+   -webkit-box-shadow: 0 0 6px #f8b9b7;
+   -moz-box-shadow: 0 0 6px #f8b9b7;
+   box-shadow: 0 0 6px #f8b9b7;
+}*/
+
+.refer-form-sec input[type="checkbox"] {
+   zoom: 1.1;
+   border-radius: 0 !important;
+}
+
+.refer-form-sec .second-box select {
+   margin-bottom: 0px !important;
+}
+
+.refer-form-sec span.currency {
+   margin-top: 0px;
+}
+
+.refer-form-sec .client-box-col-8 {
+   margin-top: 20px;
+   color: var(--dark-green);
+}
+
+.refer-form-sec .lblblk span.required {
+   color: #FF0000;
+   padding-left: 5px;
+}
+
+.refer-form-sec .lblblk span.optional {
+   color: #6F6F6F;
+   font-weight: 400;
+   padding-left: 5px;
+}
+
+.refer-form-sec .row.client-box-col-8 select {
+   margin-bottom: 0px;
+}
+
+.refer-form-sec .g-recaptcha div.error {
+   margin-bottom: -7px !important;
+}
+
+/*.refer-form-sec input.error,
+.refer-form-sec select.error {
+   border-color: #E74C3C;
+   line-height: unset;
+}*/
+
+/*.refer-form-sec label.error {
+   background: #E74C3C;
+   position: relative;
+   padding: 5px 12px;
+   display: inline-block;
+   margin-top: 10px;
+   color: #fff;
+   font-size: 15px;
+   font-weight: 400;
+   margin-bottom: 0;
+}*/
+
+.refer-form-sec #error-datepic {
+   background: #E74C3C;
+   position: relative;
+   padding: 5px 12px;
+   display: none;
+   margin-top: 10px;
+   color: #fff;
+   font-size: 15px;
+   font-weight: 400;
+}
+
+.refer-form-sec label.error:before,
+.refer-form-sec #error-datepic:before {
+   bottom: 100%;
+   left: 10%;
+   border: solid transparent;
+   content: "";
+   height: 0;
+   width: 0;
+   position: absolute;
+   pointer-events: none;
+   border-color: rgba(255, 255, 255, 0);
+   border-bottom-color: #E74C3C;
+   border-width: 6px;
+   margin-left: -8px;
+}
+
+.refer-form-sec div#ui-datepicker-div {
+   width: 26%;
+}
+
+.refer-form-sec .ui-datepicker-calendar tbody tr {
+   height: 31px;
+}
+
+.refer-form-sec label {
+   margin-bottom: 10px;
+}
+
+.refer-form-sec .ui-datepicker .ui-datepicker-title select {
+   font-size: 20px;
+}
+
+.refer-form-sec .submit-btn {
+   text-align: right;
+   background: #fff;
+   padding: 20px 30px 30px 30px;
+
+}
+
+.refer-form-sec .submit-btn button {
+   min-width: 420px;
+   display: unset;
+}
+
+.fourth-card .new-partner-radio label.error, .refer-form-sec .radio-card2 label.error {
+    position: absolute;
+    left: 0px;
+    top: 23px;
+}
+
+.toggle-radio.error {
+    margin-bottom: 15px !important;
+}
+
+.refer-form-sec input[type=checkbox] {
+   position: relative;
+   border: 1px solid var(--dark-green);
+   background: none;
+   cursor: pointer;
+   line-height: 0;
+   margin: 0 .6em 0 0;
+   outline: 0;
+   padding: 0 !important;
+   vertical-align: text-top;
+   height: 20px;
+   width: 20px;
+   -webkit-appearance: none;
+}
+
+.refer-form-sec input[type=checkbox]:hover {
+   opacity: 1;
+}
+
+.refer-form-sec input[type=checkbox]:checked {
+   background-color: var(--dark-green);
+   opacity: 1;
+}
+
+.refer-form-sec input[type=checkbox]:before {
+   content: '';
+   position: absolute;
+   right: 50%;
+   top: 50%;
+   width: 4px;
+   height: 10px;
+   border: solid #FFF;
+   border-width: 0 2px 2px 0;
+   margin: -1px -1px 0 -1px;
+   transform: rotate(45deg) translate(-50%, -50%);
+   z-index: 2;
+}
+
+.refer-form-sec label.custom-checkbox-label {
+   margin-bottom: 0;
+   font-weight: 400;
+}
+
+
+
+
+
+@media (max-width: 980px) {
+   .refer-client-inner {
+      grid-template-columns: 1fr 1fr;
+   }
+
+   .refer-form-sidebar-sec {
+      flex-direction: column;
+   }
+
+   .refer-form-sec .submit-btn button {
+      min-width: unset !important;
+      width: 100%;
+   }
+}
+
+@media (max-width: 767px) {
+   .refer-client-inner {
+      grid-template-columns: 1fr;
+      margin-top: -40px;
+   }
+
+   .refer-form-sec .form-card-box {
+      padding: 20px 15px !important;
+   }
+
+   .refer-form-sec .submit-btn {
+      text-align: unset !important;
+      padding: 0px 15px 20px 15px !important;
+   }
+
+   .fourth-card .new-partner-radio label.error {
+      bottom: -27px;
+   }
+   .toggle-radio.error {
+      margin-bottom: 40px !important;
+  }
+  .refer-form-sec form#referform .check-box-mg {
+   padding-bottom: 35px;
+  }
+.refer-form-sec form#referform .check-box-mg label#-error {
+   top: auto;
+   margin: 0;
+   bottom: 0;
+  }
+
+}
+
+@media only screen and (max-width: 786px) {
+
+   .refer-form-sec div#ui-datepicker-div {
+      width: 64% !important;
+   }
+}
+
+#contactfrm .modal-dialog{
+   padding-top: 10% !important;
+}
